@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Word Grid — 5-Letter Word Puzzle</title>
+  <meta name="description" content="Free daily 5-letter word puzzle with practice mode, streaks, color-blind-safe mode, and shareable results.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="title-wrap">
+      <h1>Daily Word Grid</h1>
+      <span id="mode-pill" class="pill">Daily</span>
+    </div>
+    <div class="controls">
+      <button id="btn-mode" class="icon-btn" type="button" title="Toggle Daily / Practice">Practice</button>
+      <button id="btn-cb" class="icon-btn" type="button" title="Color-blind safe palette">CB</button>
+      <button id="btn-share" class="icon-btn" type="button" title="Copy share grid">Share</button>
+    </div>
+  </header>
+
+  <main class="game">
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="board" class="board" aria-label="Word puzzle grid"></div>
+    <div id="keyboard" class="keyboard" aria-label="On-screen keyboard"></div>
+    <div class="stats">
+      <span>Played: <strong id="st-played">0</strong></span>
+      <span>Won: <strong id="st-won">0</strong></span>
+      <span>Streak: <strong id="st-streak">0</strong></span>
+      <button id="btn-new" class="mini-btn hidden" type="button">New Word</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
